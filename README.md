@@ -1,3 +1,5 @@
+
+
 # Pyrival Vs Code Extension
 
 ### A Python 'library' for Competitive Programming
@@ -7,6 +9,8 @@ Ever been trying to start with a competitive programming template?
 This extension will solve the issue for you and your up and running with a full template.
 
 ![Gif](code.gif)
+
+Minimum VS Code version: 1.56.0.
 
 ## Shortcuts / Commands
 
